@@ -1,0 +1,126 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(20, 14.3%, 4.1%);
+  --radius: 0.5rem;
+
+  /* Medieval/Age of Empires color palette */
+  --medieval-brown: hsl(20, 60%, 27%);
+  --medieval-chocolate: hsl(25, 58%, 46%);
+  --medieval-gold: hsl(45, 73%, 55%);
+  --parchment: hsl(40, 40%, 90%);
+  --dark-wood: hsl(30, 45%, 20%);
+  --forest-green: hsl(120, 60%, 28%);
+  --blood-red: hsl(348, 83%, 47%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .medieval-brown {
+    color: var(--medieval-brown);
+  }
+  
+  .bg-medieval-brown {
+    background-color: var(--medieval-brown);
+  }
+  
+  .medieval-chocolate {
+    color: var(--medieval-chocolate);
+  }
+  
+  .bg-medieval-chocolate {
+    background-color: var(--medieval-chocolate);
+  }
+  
+  .medieval-gold {
+    color: var(--medieval-gold);
+  }
+  
+  .bg-medieval-gold {
+    background-color: var(--medieval-gold);
+  }
+  
+  .parchment {
+    color: var(--parchment);
+  }
+  
+  .bg-parchment {
+    background-color: var(--parchment);
+  }
+  
+  .forest-green {
+    color: var(--forest-green);
+  }
+  
+  .bg-forest-green {
+    background-color: var(--forest-green);
+  }
+  
+  .bg-wood-texture {
+    background-image: linear-gradient(45deg, var(--medieval-brown) 25%, var(--medieval-chocolate) 25%, var(--medieval-chocolate) 50%, var(--medieval-brown) 50%, var(--medieval-brown) 75%, var(--medieval-chocolate) 75%, var(--medieval-chocolate));
+    background-size: 20px 20px;
+  }
+  
+  .bg-parchment-texture {
+    background-image: radial-gradient(circle at 50% 50%, var(--parchment) 0%, hsl(40, 30%, 85%) 100%);
+  }
+  
+  .font-medieval {
+    font-family: 'Cinzel', serif;
+  }
+}
